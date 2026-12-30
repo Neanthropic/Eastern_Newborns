@@ -1,0 +1,12 @@
+red_pyramid
+red_cube
+red_spheroid
+red_box
+green_pyramid
+green_cube
+green_spheroid
+green_box
+blue_pyramid
+blue_cube
+blue_spheroid
+blue_box
