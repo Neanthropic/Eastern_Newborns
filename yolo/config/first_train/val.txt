@@ -1,0 +1,8 @@
+./../../../assets/images/img_0000.jpg
+./../../../assets/images/img_0010.jpg
+./../../../assets/images/img_0020.jpg
+./../../../assets/images/img_0030.jpg
+./../../../assets/images/img_0040.jpg
+./../../../assets/images/img_1000.jpg
+./../../../assets/images/img_1010.jpg
+./../../../assets/images/img_1020.jpg

@@ -1,0 +1,24 @@
+# train_custom.yaml
+
+model: yolo26s.pt
+epochs: 32
+imgsz: 640
+
+# ========== Data augmentation settings ==========
+
+# for more information, see https://docs.ultralytics.com/guides/yolo-data-augmentation
+
+# Color augmentation
+hsv_v: 0.4
+
+# Geometric augmentation
+degrees: 10.0
+translate: 0.1
+scale: 0.5
+flipud: 0.0
+fliplr: 0.5
+
+# Image composition augmentation
+mosaic: 0.5
+mixup: 0.0
+close_mosaic: 10

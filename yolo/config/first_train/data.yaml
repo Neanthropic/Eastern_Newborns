@@ -1,0 +1,27 @@
+# data.yaml
+
+# pathは指定しない。
+#   pathを指定しないと、data.yamlの親ディレクトリからの相対パスになる。
+#   pathを指定すると、絶対パスまたは、実行ディレクトリからの相対パスになる。
+
+# 同じimageディレクトリ内の画像をtrain, val, testに分割する。
+train: train.txt
+val: val.txt
+test: test.txt
+
+# ラベル情報
+nc: 12
+names: [
+  "red_pyramid",
+  "red_cube",
+  "red_spheroid",
+  "red_box",
+  "green_pyramid",
+  "green_cube",
+  "green_spheroid",
+  "green_box",
+  "blue_pyramid",
+  "blue_cube",
+  "blue_spheroid",
+  "blue_box"
+]

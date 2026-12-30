@@ -1,5 +1,0 @@
-train: D:\yolo\dataset\images\train
-val: D:\yolo\dataset\images\val
-
-nc: 1
-names: ['pumpkin']
