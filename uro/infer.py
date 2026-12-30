@@ -67,7 +67,7 @@ from camera import (
 MODEL_PATH = os.path.join(
     "data",
     "model",
-    "pumpkin.pt"
+    "best_first_train.pt"
 )
 
 
